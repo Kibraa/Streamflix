@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>StreamFlix – Netflix style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- header -->
+  <header class="header">
+    <a href="#" class="logo"><b>Stream</b>Flix</a>
+    <nav class="nav">
+      <a class="active" href="#tendance">Accueil</a>
+      <a href="#populaires">Populaires</a>
+      <a href="#top">Top 10</a>
+      <a href="#action">Action</a>
+      <a href="#animation">Animation</a>
+    </nav>
+    <div class="spacer"></div>
+    <label class="search">
+      <input id="searchInput" type="search" placeholder="Rechercher un film...">
+    </label>
+  </header>
+
+  <!-- hero -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" id="heroBg" aria-hidden="true"></div>
+    <div class="hero__fade" aria-hidden="true"></div>
+    <div class="hero__content">
+      <div class="hero__chips" id="heroChips"></div>
+      <h1 id="heroTitle">Films et séries sans limites.</h1>
+      <p id="heroOverview">Une interface claire, rapide et responsive.</p>
+      <div class="hero__btns">
+        <button class="btn btn--play" id="btnPlay">▶︎ Lecture</button>
+        <button class="btn btn--more" id="btnMore">ℹ︎ Plus d’infos</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- sections -->
+  <section class="section" id="tendance">
+    <h2>Tendance aujourd’hui</h2>
+    <div class="row">
+      <button class="arrow arrow--l" data-target="row-trend">‹</button>
+      <div class="row__inner" id="row-trend"></div>
+      <button class="arrow arrow--r" data-target="row-trend">›</button>
+    </div>
+  </section>
+
+  <section class="section" id="populaires">
+    <h2>Populaires</h2>
+    <div class="row">
+      <button class="arrow arrow--l" data-target="row-popular">‹</button>
+      <div class="row__inner" id="row-popular"></div>
+      <button class="arrow arrow--r" data-target="row-popular">›</button>
+    </div>
+  </section>
+
+  <section class="section" id="top">
+    <h2>Top notés</h2>
+    <div class="row">
+      <button class="arrow arrow--l" data-target="row-top">‹</button>
+      <div class="row__inner" id="row-top"></div>
+      <button class="arrow arrow--r" data-target="row-top">›</button>
+    </div>
+  </section>
+
+  <section class="section" id="action">
+    <h2>Action</h2>
+    <div class="row">
+      <button class="arrow arrow--l" data-target="row-action">‹</button>
+      <div class="row__inner" id="row-action"></div>
+      <button class="arrow arrow--r" data-target="row-action">›</button>
+    </div>
+  </section>
+
+  <section class="section" id="animation">
+    <h2>Animation</h2>
+    <div class="row">
+      <button class="arrow arrow--l" data-target="row-anim">‹</button>
+      <div class="row__inner" id="row-anim"></div>
+      <button class="arrow arrow--r" data-target="row-anim">›</button>
+    </div>
+  </section>
+
+  <!-- modal bande-annonce -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__box" role="dialog" aria-modal="true" aria-label="Bande-annonce">
+      <button class="modal__close" id="closeModal">Fermer ✕</button>
+      <iframe id="player" width="100%" height="100%" src="" title="Trailer"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <script src="./scripts.js" defer></script>
+</body>
+</html>
